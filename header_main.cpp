@@ -1,5 +1,5 @@
-#include "Hello.hpp"
-#include "World.hpp"
+#include "hello.hpp"
+#include "world.hpp"
 
 int main(){
      hello();

@@ -1,6 +1,6 @@
-#include "M.hpp"
+#include "hello.hpp"
 #include <iostream>
 
-void Hello() {
+void hello() {
   std::cout << "Hello ";
 }

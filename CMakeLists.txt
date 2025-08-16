@@ -1,6 +1,7 @@
 cmake_minimum_required(VERSION 3.15 FATAL_ERROR)
 
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 project(CppAfricaModules CXX)
@@ -13,3 +14,5 @@ target_sources(
     hello_implementation.cpp
     world_implementation.cpp
 )
+
+#target_include_directories(Hello_World_Headers PRIVATE .)
